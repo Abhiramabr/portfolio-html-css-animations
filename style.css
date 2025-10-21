@@ -1,0 +1,348 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: "Poiret One", sans-serif;
+}
+nav{
+    margin-left: 100px;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
+nav ul{
+    display:flex;
+    gap:45px;
+    margin-right:40px;
+    list-style: none;
+    
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+    font-size: larger;
+    font-weight: bold;
+}
+
+
+nav a:hover{
+    color:red;
+    text-decoration: underline;
+}
+
+#home{
+    margin-left: 100px;
+    margin-top: 200px;
+    position:relative;
+}
+
+.home-contents{
+    width:45%;
+}
+
+.home-contents h1{
+    font-family: "Dancing Script", cursive;
+    font-size:72px;
+    margin-bottom: 15px;
+}
+.home-contents span{
+    font-family: "Dancing Script", cursive;
+}
+
+.home-contents p{
+    font-weight: bold;
+    text-align: justify;
+    margin-bottom: 35px;
+}
+
+.home-contents a{
+    background-color: black;
+    padding:10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    /* animation:myAnimation6 2s; */
+}
+
+.home-contents a:hover{
+    animation:myAnimation6 2s;
+}
+
+@keyframes myAnimation6{
+    from{
+        background-color: black;
+    }
+    to{
+        background-color: orange;
+    }
+
+}
+
+.home-images{
+    width:55%;
+    position:absolute;
+    height:75vh;
+    right:0;
+    top:-100px;
+
+}
+
+.groupimage{
+    position:absolute;
+    height:100%;
+    top:0;
+    left:0;
+    transition: left 1.3s,top 1.3s;
+}
+
+.home-images:hover #shapeimg{
+    top:-100px;
+}
+.home-images:hover #girlimg{
+    left:100px;
+}
+
+#about{
+    margin-top: 150px;
+    margin-left: 100px;
+}
+.main-head{
+    text-align: center;
+}
+.sub-head{
+    text-align: center;
+}
+.about-container{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top:80px;
+    align-items: center;
+}
+
+.about-image img{
+    width:75%;
+}
+
+.about-contents p{
+    font-weight: bold;
+    line-height: 1.5;
+    text-align: left;
+    font-size: large;
+}
+
+.about-contents ul{
+    list-style:none;
+}
+
+.about-contents li{
+    font-weight: bold;
+    margin-top: 7px;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.html-chart{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.base-bar{
+    width:100%;
+    height:10px;
+    border-radius: 8px;
+    background-color: black;
+    position: absolute;
+top: 40px;
+
+}
+.html-bar{
+    width:89%;
+    height:10px;
+    border-radius: 8px;
+    background-color:orange;
+    position: absolute;
+    top: 40px;
+    animation:myAnimation2 4s;
+}
+
+.css-chart{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.base-bar{
+    width:100%;
+    height:10px;
+    border-radius: 8px;
+    background-color: black;
+    position: absolute;
+    top: 40px;
+
+}
+.css-bar{
+    width:94%;
+    height:10px;
+    border-radius: 8px;
+    background-color: orange;
+    position: absolute;
+    top: 40px;
+    animation:myAnimation3 4s;
+}
+
+.js-chart{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.base-bar{
+    width:100%;
+    height:10px;
+    border-radius: 8px;
+    background-color: black;
+    position: absolute;
+    top: 40px;
+
+}
+.js-bar{
+    width:75%;
+    height:10px;
+    border-radius: 8px;
+    background-color: orange;
+    position: absolute;
+    top: 40px;
+    animation:myAnimation4 4s;
+}
+
+.react-chart{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.base-bar{
+    width:100%;
+    height:10px;
+    border-radius: 8px;
+    background-color: black;
+    position: absolute;
+    top: 40px;
+
+}
+.react-bar{
+    width:95%;
+    height:10px;
+    border-radius: 8px;
+    background-color: orange;
+    position: absolute;
+    top: 40px;
+    animation:myAnimation5 4s;
+}
+
+.parent-container{
+    display:flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.icon-container a{
+    font-size: 40px;
+    color:black
+}
+
+.icon-container{
+    padding:15px;
+    border-radius: 50%;
+    
+}
+
+.icon-container:hover{
+    /* background-color: yellow; */
+    background-image: linear-gradient(to bottom, orange,green);
+    animation: myAnimation 4s;
+
+}
+
+@keyframes myAnimation{
+    0%{
+        transform:rotate(30deg)
+    }
+    25%{
+        transform:rotate(-30deg)
+    }
+    50%{
+        transform:rotate(30deg)
+    }
+    75%{
+        transform:rotate(-30deg)
+    }
+    100%{
+        transform:rotate(30deg)
+    }
+}
+.icon-container:hover a{
+    color:white;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: orange;
+
+}
+::-webkit-scrollbar-track{
+    background-color: white;
+}
+
+.chart-container html-bar:hover{
+    animation:myAnimation2 5s;
+
+}
+
+@keyframes myAnimation2{
+    from{
+        background-color: orange; width:0%;
+    }
+    to{
+        background-color: orange;width:89%;
+    }
+}
+
+@keyframes myAnimation3{
+    from{
+        background-color: orange; width:0%;
+    }
+    to{
+        background-color: orange;width:94%;
+    }
+}
+
+@keyframes myAnimation4{
+    from{
+        background-color: orange; width:0%;
+    }
+    to{
+        background-color: orange;width:75%;
+    }
+}
+
+@keyframes myAnimation5{
+    from{
+        background-color: orange; width:0%;
+    }
+    to{
+        background-color: orange;width:95%;
+    }
+}
